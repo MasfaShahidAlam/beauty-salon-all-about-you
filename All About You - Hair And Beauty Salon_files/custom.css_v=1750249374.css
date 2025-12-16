@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<title>All About You - Hair And Beauty Salon</title>
+		<meta name="description" content="" />
+		<meta name="keywords" content="" />
+		<meta name="author" content="We Create! digital design" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+		<link rel="apple-touch-icon-precomposed" sizes="57x57" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-57x57.png" />
+		
+		<meta http-equiv="expires" content="Sun, 01 Jan 2014 00:00:00 GMT"/>
+		<meta http-equiv="pragma" content="no-cache" />		
+				
+		<link rel="apple-touch-icon-precomposed" sizes="114x114" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-114x114.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="72x72" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-72x72.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="144x144" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-144x144.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="60x60" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-60x60.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="120x120" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-120x120.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="76x76" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-76x76.png" />
+		<link rel="apple-touch-icon-precomposed" sizes="152x152" href="https://www.allaboutyouhairandbeauty.com/favicon/apple-touch-icon-152x152.png" />
+		<link rel="icon" type="image/png" href="https://www.allaboutyouhairandbeauty.com/favicon/favicon-196x196.png" sizes="196x196" />
+		<link rel="icon" type="image/png" href="https://www.allaboutyouhairandbeauty.com/favicon/favicon-96x96.png" sizes="96x96" />
+		<link rel="icon" type="image/png" href="https://www.allaboutyouhairandbeauty.com/favicon/favicon-32x32.png" sizes="32x32" />
+		<link rel="icon" type="image/png" href="https://www.allaboutyouhairandbeauty.com/favicon/favicon-16x16.png" sizes="16x16" />
+		<link rel="icon" type="image/png" href="https://www.allaboutyouhairandbeauty.com/favicon/favicon-128.png" sizes="128x128" />
+		<meta name="application-name" content="&nbsp;"/>
+        <meta http-equiv="Cache-Control" content="no-store" />
+		<meta name="msapplication-TileColor" content="#FFFFFF" />
+		<meta name="msapplication-TileImage" content="mstile-144x144.png" />
+		<meta name="msapplication-square70x70logo" content="mstile-70x70.png" />
+		<meta name="msapplication-square150x150logo" content="mstile-150x150.png" />
+		<meta name="msapplication-wide310x150logo" content="mstile-310x150.png" />
+		<meta name="msapplication-square310x310logo" content="mstile-310x310.png" />
+		<link rel="shortcut icon" href="https://www.allaboutyouhairandbeauty.com/favicon.ico" type="image/x-icon">
+		<link rel="icon" href="https://www.allaboutyouhairandbeauty.com/favicon.ico" type="image/x-icon">
+		<link href="https://www.allaboutyouhairandbeauty.com/css/vendor/material-icons.min.css" rel="stylesheet" media="screen">
+		<link href="https://www.allaboutyouhairandbeauty.com/css/vendor/socicon.min.css" rel="stylesheet" media="screen">
+		<link href="https://www.allaboutyouhairandbeauty.com/css/vendor/bootstrap.min.css" rel="stylesheet" media="screen">
+		<link href="https://www.allaboutyouhairandbeauty.com/css/theme.css" rel="stylesheet" media="screen">
+		<link href="https://www.allaboutyouhairandbeauty.com/css/accordion.css" rel="stylesheet" media="screen">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Caveat">
+		<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Tangerine">
+		<link href="css/custom.css%3Fv=1750249374.css" rel="stylesheet" media="screen">
+
+<style>
+.offers_price {
+	font-size:25px;
+}
+
+.offers_border {
+	padding: 10px 10px 10px 10px;
+	border-radius: 10px;
+	border: 1px solid #ddd;
+	height: 300px;
+}
+
+.offer_text {
+	font-size:20px;
+
+}
+</style>
+
+<Style>
+.subtitle
+    {
+        font-weight: 300;
+    }
+    
+</Style>        
+        
+        
+<style>
+/*
+@import url(https://fonts.googleapis.com/css?family=Caveat:100,400,300,500,600);
+* {
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+}
+*/
+
+.slide .reviewImage {
+	width:150px;
+	height: auto;
+}
+
+.reviewText {
+	font-family: 'Caveat', serif;
+	font-size: 32px;
+	font-weight: 400;
+}
+
+.reviewName {
+	font-size: 16px;
+}
+
+.reviewDate {
+	font-size: 16px;
+}
+</style>
+
+
+<style>
+.accordion {
+  	width: 100%;
+  	max-width: 1000px;
+  	min-height: 400px;
+}
+
+.accordion ul li {
+  	height: 400px; 
+}
+</style>
+		
+<style>
+.slide
+{
+	font-family: 'Caveat', serif;
+	font-size: 28px;
+	padding-left:5px;
+	padding-right:5px;
+}
+
+.padPromoColTop
+{
+	padding-top:70px;
+}
+
+@media only screen and (max-width: 768px) {
+
+	.padPromoColTop
+	{
+		padding-top:0px;
+	}
+}
+
+// stop spam bots
+
+input[type="text"]#website { display: none; }
+input#website { display: none; }
+
+.input_ok {
+		border: 2px solid #ededed;
+}
+
+.input_invalid {
+		border-color: pink;
+}
+		</style>
+		<style>
+
+.hero-slider2 .slide
+{
+	max-width:512px;
+	min-height:100px;
+}
+
+.owl-carousel.owl-loaded {
+	display: block;
+	padding-top: 10px;
+}
+
+.owl-dots {
+	display: none !important;
+	
+}
+</style>
+
+		
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-133835165-1"></script>
+<script>
+   window.dataLayer = window.dataLayer || [];
+   function gtag(){dataLayer.push(arguments);}
+   gtag('js', new Date());
+
+   gtag('config', 'UA-133835165-1');
+</script>		
+				
+ <!-- JavaScript (jQuery) libraries, plugins and custom scripts -->
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/jquery-2.1.4.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/modernizr.custom.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/bootstrap.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/smoothscroll.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/velocity.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/waves.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/icheck.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/gmap3.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/owl.carousel.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/jquery.downCount.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/magnific-popup.min.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/scripts.js"></script>
+		
+<!-- Global site tag (gtag.js) - Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=UA-133835165-1"></script>
+<script>
+   window.dataLayer = window.dataLayer || [];
+   function gtag(){dataLayer.push(arguments);}
+   gtag('js', new Date());
+
+   gtag('config', 'UA-133835165-1');
+</script>
+		
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/page-preloading.js"></script>
+  <script src="https://www.allaboutyouhairandbeauty.com/js/vendor/modernizr.custom.js"></script>
+	</head>
+	<body class="nav-home page-preloading">
+		<div class="page-preloader">
+			<div class="preloader">
+				<img src="https://www.allaboutyouhairandbeauty.com/img/preloader.gif" alt="Preloader">
+			</div>
+		</div>
+		<div class="page-wrapper" style="max-width:1024px;">
+			<header class="navbar navbar-sticky">
+      <!-- Site Logo -->
+	<a href="https://www.allaboutyouhairandbeauty.com/index.html" class="site-logo visible-desktop">
+		<span><img src="https://www.allaboutyouhairandbeauty.com/images/logo2.jpg"  /></span>
+	</a><!-- site-logo.visible-desktop -->
+	<a href="https://www.allaboutyouhairandbeauty.com/index.html" class="site-logo visible-mobile">
+		<img src="https://www.allaboutyouhairandbeauty.com/images/logo2.jpg" />
+	</a><!-- site-logo.visible-mobile -->
+
+      <!-- Toolbar -->
+
+      <!-- Toolbar Dropdown -->
+
+	<div class="toolbar-dropdown">
+		<div class="toolbar-section" id="menu">
+			<div class="inner">
+				<!--
+				<ul class="main-navigation space-bottom">
+					<li><a href="https://www.allaboutyouhairandbeauty.com/index.html" target="_self">Home</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/products.html"  target="_self">Products</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/services.html"  target="_self">Services - Hair</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/services-beauty.html"  target="_self">Services - Beauty</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/services-skin.html"  target="_self">Services - Skin</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/services-nails.html"  target="_self">Services - Nails</a></li>
+					<li style="display:none;"><a href="https://www.allaboutyouhairandbeauty.com/services-massage.html" target="_self">Services - Massage</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/services-wax.html" target="_self">Services - Waxing</a></li>
+                    <li><a href="https://www.allaboutyouhairandbeauty.com/services-laser.html" target="_self">Services - Laser Hair Removal</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/team.html"  target="_self">Our Team</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/bookonline.html" target="_self">Book Online</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/cancellation.html" target="_self">Cancellation Policy</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/privacypolicy.html" target="_self">Privacy Policy</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/faq.html" target="_self">FAQ</a></li>
+					<li><a href="https://www.allaboutyouhairandbeauty.com/contacts.html"  target="_self">Contact Us</a></li>
+				</ul>
+				/-->
+				<ul class="list-icon text-sm">
+					<li>
+						<i class="material-icons location_on"></i>
+						<b>All About You Hair and Beauty</b><br>
+						186 Wandsworth Road<br>
+						South West Lambeth<br>
+						London,<br>
+						SW8 2JU
+					</li>
+					<li>
+						<i class="material-icons phone"></i>
+						0207 4507 949
+					</li>
+					<li>
+						<i class="material-icons email"></i>
+						
+						<!-- <a href="mailto:tony@tonymonckton.co.uk">tony@tonymonckton.co.uk -->
+						<a href="mailto:allaboutyou_salon@yahoo.com">allaboutyou_salon@yahoo.com</a>
+					</li>
+					<li>
+						<i class="material-icons share"></i>
+						<div class="social-bar display-inline">
+							<a href="https://www.facebook.com/All-about-you-hair-beauty-1007201259462606/" class="sb-facebook" target="_blank" >
+							<i class="socicon-facebook"></i>
+							</a>
+							<a href="https://www.instagram.com/allaboutyou_salon2019" class="sb-instagram" target="_blank" >
+							<i class="socicon-instagram"></i>
+							</a>
+							<a href="https://www.google.com/maps/place/All+About+You+Hair+and+Beauty/@51.4763912,-0.1307709,15z/data=!4m5!3m4!1s0x0:0xdd3f465c8b0a0b34!8m2!3d51.4763912!4d-0.1307709?hl=en-GB" class="sb-google" target="_blank" >
+								<i class="socicon-google"></i>
+							</a>
+						</div>
+					</li>
+				</ul>
+
+			</div>
+		</div>
+	</div>
+</header>
+		
+<section id="sticky">
+<div class="bookcontainer" align="center">
+	<button style="" onclick="window.location.href='https://phorest.com/book/salons/allaboutyousalonltd'">Book online</button>
+<!--    <a href="https://www.allaboutyouhairandbeauty.com/bookonline.php" target="_self" style="padding-top:0px;text-decoration:none;">
+		<div class="bookcolumn">Book Online</div>
+	</a>
+/-->
+    <div class="bookcolumn">Call: 0207 4507 949</div>
+</div>
+</section>				<section id="owl_carousel" style="padding-top:0px;">
+				
+<div class="slider">
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/photo-2019-05-01-13-28-56-copy.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/slide3-2.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/photo-2019-05-01-13-29-20.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/slide5-1.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/slide6-1.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/photo-2019-05-01-13-28-35-1.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/slide4-2.jpg" />
+		</div>
+	
+		<div class="item">
+			<img class="imgFullWidth owlItem" src= "https://www.allaboutyouhairandbeauty.com/perch/resources/slider/photo-2019-05-01-13-25-31.jpg" />
+		</div>
+	
+</div>
+				<!-- <img style="border-width: 0px;width:100%; height:auto;" src="images/wellabanner2.jpg"  />  -->
+			</section>
+			<section class="container padding-top-2x padding-bottom-1x">
+				<h2>All About You Hair and Beauty Salon</h2>				<div class="row padding-top">
+					<div class="col-md-12 padding-bottom">
+						<h3>Our Salon</h3>
+<p>At all about you hair &amp; beauty, we offer the highest quality Beauty Salon services in South London. We are here to listen, advice and look after all your Hair and beauty needs. We are a family friendly salon offering treatments for all ages. We constantly update our knowledge and skills to ensure you receive the best care and service possible. We aim to provide a professional and skilful service.  </p>
+<p>We speak your language: English, Russian, Romanian, Turkish, Bulgarian and Italian.</p>					</div>
+				</div>
+			</section>
+<!--			
+			<section class="container padding-top-2x padding-bottom-1x">
+				<h3>New Services</h3>
+				<div aligh="center">
+				    <p>We now offer Laser Hair Removal service. Our trained therapists are equipped with industry-leading medical grade machines, designed to treat all skin types and deliver the best results possible.
+				    </p>
+				    <br>
+				    <div align="center" style="font-size:18px; font-style:italic; font-weight:100;">
+                        For more information call 0207 4507 949
+                    </div>
+				<br>
+                </div>
+			</section>
+-->            
+            <section class="container">
+                    <h1 class="productsH1">New Services</h1>
+                    <div class="row">
+                        <div class="col-sm-7 space-bottom-2x">
+                            <p>
+                                We now offer <span style="font-weight:600;">Laser Hair Removal</span> service. Our trained therapists are equipped with industry-leading medical grade machines, designed to treat all skin types and deliver the best results possible.
+                            </p>
+                            <br>
+                            <div align="center" style="font-size:16px; font-style:italic; font-weight:100;">
+                                For more information call 0207 4507 949
+                            </div>
+                        </div>
+                        <div class="col-sm-5 space-bottom-2x">
+                            <div align="center">
+                            <img id="prodImage3" class="imgFullWidth" style="width:300px; height: auto;" src="https://www.allaboutyouhairandbeauty.com/aimages/laser/laser2.jpg" alt="">
+                            </div>
+                        </div>
+                    </div>
+            </section>            
+            <hr style="width:75%;">
+            <br><br>
+            <section class="container padBottom">
+				    <div class="row">
+					   <div class="col-sm-5 space-bottom-2x">
+                            <div align="center">
+						      <img id="prodImage2" class="imgFullWidth" src="https://www.allaboutyouhairandbeauty.com/aimages/skin/Carbon-peel.jpg"  style="width:300px; height: auto;" alt="">
+                            </div>
+					   </div>
+					   <div class="col-sm-7 space-bottom-2x">
+						  <p>
+                              Our new skin treatment <span style="font-weight:600;">Carbon Laser Peel Facial</span> service, is a technique that combines the effectiveness of laser treatment with the goodness of carbon. It is also known as the ‘China Doll Peel’ owing to its effect on the skin.
+                           </p>
+					   </div>
+                            <br>
+                            <div align="center" style="font-size:16px; font-style:italic; font-weight:100;">
+                                For more information call 0207 4507 949
+                            </div>
+				    </div>
+			 </section>            
+            <hr style="width:75%;">
+            <br><br>
+            <section class="container">
+                    <div class="row">
+                        <div class="col-sm-7 space-bottom-2x">
+                                <span style="font-weight:600;">Drema Skin Treatments</span>
+                                    <br><br>
+                                    <div class="subtitle">Xlase Rejuve Treatment</div>
+                                <p>
+                                    People constantly complain about having wrinkles and wonder about reversing the effects of aging and sundamaged skin. XLase Technology can be used for skin rejuvenation as well as healing skin problems with great results.
+                                </p>
+                                    <br>
+                                <div class="subtitle">Xlase Resurfacing Peel</div>
+                                <p>
+                                    Alpha Peel is a mandelic acid peeling which is widely used for its exfoliating and antioxidant properties.<br>
+                                    Recommended for Ideal in case of ageing skin, pigmentation and scars of varying nature (acne, etc..) When combined with Xlase Diode Dermacare Facials the results are simply amazing!
+                                </p>
+                                <br>
+                                <div class="subtitle">Xlase Rejuve Neolight – Whitening Treatment</div>
+                                <p>
+                                    This Treatment is a unique and exclusive treatment ideal for Pigmentation issues, Age Spots, Sun Burn Marks and uneven Skin Color.
+                                </p>
+                                <p>
+                                    Neolight is the most effective and innovative sterile meso-cocktails for hyperpigmentations, melasma, sun damage, age spots and acne scars. It contains a complete formula thanks to its active ingredients that work in synergy. Neolight’s action is fast and visible from the first session. It reduces the melanin quantity and also inhibits melanocytes dendricity, making difficult the melanosome trasfer to keratinocytes, in just 10 days.
+                                </p>
+                                <br>
+                                <div align="center" style="font-size:16px; font-style:italic; font-weight:100;">
+                                    For more information click 
+                                    <a href="services-laser.html" style="cursor:pointer;" target="_blank">Here</a><br> or call 0207 4507 949
+                                </div>
+                        </div>
+                        <div class="col-sm-5 space-bottom-2x">
+                            <div align="center">
+                            <img id="prodImage3" class="imgFullWidth" style="width:300px; height: auto;" src="https://www.allaboutyouhairandbeauty.com/aimages/laser/XlaseResurfacing2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+            </section>
+            
+            
+            
+            <section class="container padding-top-2x padding-bottom-1x">
+				<h3>Our Offers</h3>
+<!--
+				<div class="row padding-top">
+					<div class="col-xs-6 col-md-3 teampadding">
+						<div class="teammate offers_border">
+							<h2>Ladies Offers</h2>
+							<span class="fontBold offers_price">25% off</span>
+							<br><br>
+							<p class="offer_text">Balayage or Highlights or Root Color with Haircut & Blow dry</p>
+						</div>
+					</div>
+					<div class="col-xs-6 col-md-3 teampadding">
+						<div class="teammate offers_border">
+							<h2>Gent's Offers</h2>
+							<span class="fontBold offers_price">£25</span>
+							<br><br>
+							<p class="offer_text">HairCut<br>On Your First Visit</p>
+						</div>
+					</div>
+					<div class="col-xs-6 col-md-3 teampadding">
+						<div class="teammate offers_border">
+							<h2>Beauty Offer</h2>
+							<span class="fontBold offers_price">20% off</span>
+							<br><br>
+							<p class="offer_text">For any two beauty treatments</p>
+						</div>
+					</div>
+					<div class="col-xs-6 col-md-3 teampadding">
+						<div class="teammate offers_border">
+							<h2>Nail's Offer</h2>
+							<span class="fontBold offers_price">20% off</span>
+							<br><br>
+							<p class="offer_text">Gel Polish Manicure and Pedicure</p>
+						</div>
+					</div>
+				</div>
+-->
+				<div aligh="center">
+				<p>We have offers available for Hair, Waxing and Beauty treatments. Please follow the link below to view our latest offers, or call the salon to book an offer.</p>
+				<br>
+				<div align="center" style="font-size:20px; font-style:italic; font-weight:100;">Offers on-line click <a href="https://www.fresha.com/all-about-you-salon-ltd-xftg5p83/vouchers?menu=true" style="cursor:pointer;" target="_blank">here</a></div>
+				    <br>
+                </div>
+			</section>
+			
+			<hr>
+
+			<section class="hero-slider2 padding-bottom-1x" data-loop="true" data-autoplay="true" data-interval="3000" style="">
+				<h3 class="text-center padding-top">
+					Our Reviews				</h3>
+				<div align="center" class="inner">
+					<br><br>
+					<div class="slide">
+						<p class="text-center text-sm">
+							<img class="reviewImage" src="https://www.allaboutyouhairandbeauty.com/img/5star.png" />
+							<br>
+							<div class="reviewText">
+								<p class="reviewText">This is truly the most magical place to get your hair done! Savash cut both my daughters and my hair and he took the time to really understand what I wanted to achieve, how we style our hair and what we’ve liked and not liked about cuts in the past.</p>
+							</div>
+							<br>	
+							<p class="reviewName">Aynasha</p>
+							<br>
+							<p class="reviewDate"></p>
+					</div>
+			<div class="slide">
+	<p class="text-center text-sm">
+		<img class="reviewImage" src="https://www.allaboutyouhairandbeauty.com/img/5star.png" />
+		<br>
+		<div class="reviewText">
+			<p class="reviewText"><p>Very friendly atmosphere. Knew exactly what I wanted without having to ask. Matched the colour to my hair perfectly. Usually would go to high street brands such as head masters but this is my new local favourite. Will definitely be returning.</p>
+		</div>
+		<br>	
+		<p class="reviewName">Bella</p>
+		<br>
+		<p class="reviewDate"></p>
+
+</div><div class="slide">
+	<p class="text-center text-sm">
+		<img class="reviewImage" src="https://www.allaboutyouhairandbeauty.com/img/5star.png" />
+		<br>
+		<div class="reviewText">
+			<p class="reviewText"><p>Very nice clean salon with friendly staff! Very quick and nice job</p>
+		</div>
+		<br>	
+		<p class="reviewName">Harriette</p>
+		<br>
+		<p class="reviewDate"></p>
+
+</div><div class="slide">
+	<p class="text-center text-sm">
+		<img class="reviewImage" src="https://www.allaboutyouhairandbeauty.com/img/5star.png" />
+		<br>
+		<div class="reviewText">
+			<p class="reviewText"><p>Great gel manicure, safe, clean and welcoming environment</p>
+		</div>
+		<br>	
+		<p class="reviewName">Emma</p>
+		<br>
+		<p class="reviewDate"></p>
+	</p>
+</div>
+	<div class="slide">
+	<p class="text-center text-sm">
+		<img class="reviewImage" src="https://www.allaboutyouhairandbeauty.com/img/5star.png" />
+		<br>
+		<div class="reviewText">
+			<p class="reviewText"><p>Very friendly and makes you feel comfortable! Best highlight I’ve got done in London, so will return for sure!! thanks Davide</p>
+		</div>
+		<br>	
+		<p class="reviewName">Laurissa</p>
+		<br>
+		<p class="reviewDate"></p>
+</div>				
+			
+</section>
+
+
+
+			<hr>
+			<section class="container  padding-bottom-2x">
+				<h3 class="text-center padding-top">We are here!</h3>
+				<p class="text-center text-sm">
+					186 Wandsworth Road<br>
+					South West Lambeth<br>
+					London<br>
+					SW8 2JU<br>
+				</p>
+			</section>
+			<section class="container padding-bottom-2x padding-top-0x">
+				<h2>Map</h2>
+				<div style="width: 100%">
+					<iframe width="100%" height="400" src="https://maps.google.com/maps?width=100%&amp;height=600&amp;hl=en&amp;q=186%20Wandsworth%20Rd%2C%20London%20SW8%202JU+(All%20About%20You%20Hair%20and%20Beauty)&amp;ie=UTF8&amp;t=&amp;z=14&amp;iwloc=B&amp;output=embed" frameborder="0" scrolling="no" marginheight="0" marginwidth="0"><a href="https://www.maps.ie/map-my-route/">Draw map route</a></iframe>
+				</div><br />
+			</section>
+			
+			
+					<footer class="footer" style="padding-bottom:30px;">
+				<div class="column" style="padding-top:10px;">
+					
+					<div class="bookcontainer" align="center">
+					<button style="" onclick="window.location.href='https://phorest.com/book/salons/allaboutyousalonltd'">Book online</button>
+<!--    <a href="https://www.allaboutyouhairandbeauty.com/bookonline.php" target="_self" style="padding-top:0px;text-decoration:none;">
+		<div class="bookcolumn">Book Online</div>
+	</a>
+/-->
+    				<div class="bookcolumn">Call: 0207 4507 949</div>
+					</div>
+					<!--
+					<h3 class="text-center padding-top">Quick Links</h3>
+					<a href="https://www.allaboutyouhairandbeauty.com/index.html" target="_self">Home</a><br>
+					<a href="https://www.allaboutyouhairandbeauty.com/products.html"  target="_self">Products</a><br>
+					<a href="https://www.allaboutyouhairandbeauty.com/services.html"  target="_self">Services</a><br>
+					<a href="https://www.allaboutyouhairandbeauty.com/bookonline.html" target="_blank">Book Online</a><br>
+					<a href="https://www.allaboutyouhairandbeauty.com/contacts.html"  target="_self">Contact Us</a><br>
+					/-->
+				</div>
+				<div class="column" style="padding-top:10px;">
+					<div id="signupTitle">
+						<h3 class="text-center padding-top">Opening Times</h3>
+						Mon-Fri: 9:30am - 8:00pm<br>
+						Sat:  9:00am - 6:30pm<br>
+						Sun: 10:00am - 5:00pm<br>
+						<br>
+					</div>
+				</div>
+				<div class="column"  style="padding-top:10px;">
+					<div class="space-bottom-1x">
+						<h3 class="text-center padding-top">Links</h3>
+						<div class="social-bar text-center space-bottom">
+							<a href="https://www.facebook.com/All-about-you-hair-beauty-1007201259462606/" class="sb-facebook" target="_blank">
+								<i class="socicon-facebook"></i>
+							</a>
+							<!--
+							<a href="https://twitter.com" class="sb-twitter" target="_blank">
+								<i class="socicon-twitter"></i>
+							</a>
+							-->
+							<!--
+							<a href="https://www.youtube.com" class="sb-youtube" target="_blank" >
+								<i class="socicon-youtube"></i>
+							</a>
+							-->
+							<a href="https://www.instagram.com/allaboutyou_salon2019" class="sb-instagram" target="_blank" >
+							<i class="socicon-instagram"></i>
+							</a>
+							<a href="https://www.google.com/maps/place/All+About+You+Hair+and+Beauty/@51.4763912,-0.1307709,15z/data=!4m5!3m4!1s0x0:0xdd3f465c8b0a0b34!8m2!3d51.4763912!4d-0.1307709?hl=en-GB" class="sb-google" target="_blank" >
+								<i class="socicon-google"></i>
+							</a>
+						</div>
+						<div class="social-bar text-center space-bottom">
+							<p class="copyright">&copy; 2019 <i class="text-danger material-icons favorite"></i> by Tony Monckton</p>
+						</div>
+						<div class="scroll-to-top-btn"><i class="material-icons trending_flat"></i></div>
+					</div>
+				</div>
+			</footer>
+
+<script>
+	jQuery(document).ready(function()
+	{
+		$('#mc_signup').on('submit', function(e) 
+		{
+		    e.preventDefault(); //Prevents default submit
+		
+		    var form = $(this); 
+		    var post_url = form.attr('action'); 
+		    var post_data = form.serialize(); //Serialized the form data for process.php
+		
+//			$('#hairTitle').html("&nbsp;");
+		    $('#signupForm').html("<div align='center'><img src='https://www.allaboutyouhairandbeauty.com/images/loading.gif' /><br>Please Wait...</div>");
+
+		    $.ajax(
+			{
+				type: 'POST',
+				url: 'mc_subscribe.php',
+				data: post_data,
+		        success: function(res) 
+				{
+					$('#signupTitle').fadeOut(500);				
+					$('#signupForm').fadeOut(500, function()
+					{
+						//alert(res['results']);
+						$('#mc_signup-result').html("<h3 class='text-center padding-top'>Subscription Successful</h3><br><p>Thank you for signing-up</p>");
+		            });
+				},
+				fail: function(fal)
+				{
+					$('#mc_signup-result').html("failed");
+				}
+		    });
+		});
+	});	
+</script>
+		</div>
+<script>
+
+	jQuery(document).ready(function()
+	{
+		var aTotal = $('.accordion .accordion-item').length;
+		
+		$('.accordion .accordion-item').each(function(i) {
+			if (i === 0) {
+				 $(this).css("border","1px solid #9f9f9f");
+				 $(this).css("border-right","0px solid #9f9f9f");
+			} else if (i === (aTotal-1))  {
+	  			$(this).css("border","1px solid #9f9f9f");
+			} else {
+				$(this).css("border","1px solid #9f9f9f");
+				$(this).css("border-right","0px solid #9f9f9f");
+			}
+		});
+		
+        $('.slider').owlCarousel({
+            loop:true,
+            autoplay: true,
+            responsiveClass:true,
+            items: 1,
+            nav: false,
+            dots: false
+        });
+
+		var $heroSlider = $( '.hero-slider2 .inner' );
+		if ( $heroSlider.length > 0 ) {
+			$heroSlider.each( function () {
+	
+			var	loop = $(this).parent().data('loop'),
+					autoplay = $(this).parent().data('autoplay'),
+					interval = $(this).parent().data('interval') || 3000;
+	
+				$(this).owlCarousel({
+					items: 1,
+					loop: loop,
+					margin: 0,
+					nav: false,
+					dots: false,
+					pagination: false,
+					navText: [ , ],
+					autoplay: autoplay,
+					autoplayTimeout: interval,
+					autoplayHoverPause: true,
+					smartSpeed: 450
+				});
+			});
+		}
+
+	});	
+	
+</script>
+
+<script>
+
+
+	
+</script>
+	</body><!-- <body> -->
+</html>
